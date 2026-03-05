@@ -1,0 +1,50 @@
+.Booking{
+text-align: center;
+color:#440250;
+}
+
+body{
+background-color:#ffe6f0;
+font-family: Arial, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+form{
+background:#ffe6f0;
+padding:30px;
+border-radius:15px;
+width:350px;
+box-shadow:0 5px 15px rgba(91, 16, 64, 0.1);
+}
+
+input{
+width:100%;
+padding:10px;
+border:1px solid pink;
+border-radius:8px;
+}
+
+button{
+width:100%;
+padding:10px;
+background-color:#a22463;
+color:#fff7fb;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+label{
+    font-size: 14px;
+    font-weight: bold;
+    color:#a22463;
+    align-items: center;
+}
+input:focus{
+outline: none;
+border-color: pink;
+}

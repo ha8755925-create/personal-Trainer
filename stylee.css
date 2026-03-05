@@ -1,0 +1,130 @@
+body{
+background-color:#FFEDFA;
+font-family: "Playwrite NZ Basic Guides", cursive;
+font-weight: 400;
+font-style:italic;
+font-size: 20px;
+margin:0px ;
+padding:0px;
+}
+
+.span{
+    color:#161179;
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+header{
+background-color:#9e416b;
+display: flex;
+justify-content: space-between;
+text-align: center;
+padding:20px;
+position: sticky;
+top:0px;
+gap: 10px;
+}
+    
+
+nav a{
+    color:#161179;
+    padding-bottom: 15px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+nav a:hover{
+    display: inline-block;
+    color:#FFEDFA;
+    transition: 0.5s;
+    transform: scale(1.2);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 25px ;
+  background-color:#a43e7d;
+  color:#161179;
+  text-decoration: none;
+  border-radius: 5px;
+  border: 20px;
+}
+
+.hsection{
+ display:flex;
+justify-content: space-between;
+ align-items: center;
+color:#a43e7d;
+padding: 100px 80px;
+}
+
+.image-content{
+border: 3px solid #BE5985;
+    border-radius: 35px;
+    overflow: hidden;
+    font-size: 0;
+} 
+.hsection button{
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: #BE5985;
+    color:#FFEDFA; ;
+    padding: 12px 25px;
+}
+
+.Asection{
+background-color:#9e416b;
+border-radius: 30px;
+padding: 80px 20px;
+text-align: center;
+min-width: 500px;
+}
+.Asection h2{
+color:#161179;
+font-size: 50px;
+font-weight: 20px;
+}
+.Asection P{
+color: #161179;
+line-height: 1.8;
+margin-bottom: 40px;
+font-size: 20px;
+}
+
+.cards{
+    display:block;
+    gap: 50px;
+}
+.card{
+display: flex;
+justify-content:space-between;
+text-align: center;
+background-color: #FFEDFA;
+padding:30px ;
+margin: 20px;
+border-radius: 30px;
+border: 3px solid #FFEDFA;
+}
+.card:hover{
+color: #a65b7b;
+transform: scale(1.05);
+}
+.card img{
+    border: 3px solid  #05111d  ;
+    border-radius: 20px;
+}
+h2{
+text-align: center;
+color: #161179;
+}
+.Csection{
+margin:25px;
+}
+.Csection a{
+color: #161179;
+text-decoration: none;
+
+}
+.Csection:hover{
+    color: #a65b7b;
+}
